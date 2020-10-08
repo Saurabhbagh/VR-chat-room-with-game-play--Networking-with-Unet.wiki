@@ -31,4 +31,27 @@
 
 # Note: 
                       The voice chat system is a bit buggy. For more information check the presentation.
-      
+
+# About the Game: 
+
+## Game Concept: 
+![](https://github.com/Saurabhbagh/VR-chat-room-with-game-play--Networking-with-Unet/blob/master/Images/Concept.PNG?raw=true)
+
+## Environment: 
+![](https://github.com/Saurabhbagh/VR-chat-room-with-game-play--Networking-with-Unet/blob/master/Images/environment.png?raw=true)
+
+## Username: 
+![](https://github.com/Saurabhbagh/VR-chat-room-with-game-play--Networking-with-Unet/blob/master/Images/Username.PNG?raw=true)
+
+## InGame View: 
+![](https://github.com/Saurabhbagh/VR-chat-room-with-game-play--Networking-with-Unet/blob/master/Images/UserAfter%20Entering%20Game.PNG?raw=true)
+
+## Multiplayer View: 
+![](https://github.com/Saurabhbagh/VR-chat-room-with-game-play--Networking-with-Unet/blob/master/Images/User%20With%20names.PNG?raw=true)
+
+## Player Health:
+![](https://github.com/Saurabhbagh/VR-chat-room-with-game-play--Networking-with-Unet/blob/master/Images/Player%20Health.PNG?raw=true)
+
+## Voice Concept:
+![](https://github.com/Saurabhbagh/VR-chat-room-with-game-play--Networking-with-Unet/blob/master/Images/Voice%20Concept.PNG?raw=true)
+
