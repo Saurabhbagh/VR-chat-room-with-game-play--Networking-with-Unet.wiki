@@ -25,5 +25,10 @@
 # 12-07-2019
            Released
            
+
+# Documentation: 
+                      The documentation is present in the Doxygen.7z file.
+
 # Note: 
-                      The voice chat system is a bit buggy. For more information check the presentation.      
+                      The voice chat system is a bit buggy. For more information check the presentation.
+      
